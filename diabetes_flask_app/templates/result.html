@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="result {{ 'positive' if result.label == 1 else 'negative' }}">
+  <h2>Prediction: {{ result.text }}</h2>
+  <p>Probability of diabetes: <b>{{ result.prob_diabetes }}%</b></p>
+  <p>Probability of no diabetes: <b>{{ result.prob_no_diabetes }}%</b></p>
+</div>
+
+<h3>Submitted values</h3>
+<table>
+  {% for name, label, lo, hi, step, hint in fields %}
+  <tr><td>{{ label }}</td><td>{{ values[name] }}</td></tr>
+  {% endfor %}
+</table>
+
+<a class="back" href="/">← Make another prediction</a>
+{% endblock %}

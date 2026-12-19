@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diabetes Prediction (ANN)</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🩺 Diabetes Prediction</h1>
+    <p class="subtitle">Artificial Neural Network trained on the Pima Indians Diabetes Dataset</p>
+    {% block content %}{% endblock %}
+    <p class="footer">Educational project (AI Lab Task 5). Not a medical diagnosis.</p>
+  </div>
+</body>
+</html>
